@@ -247,3 +247,64 @@ button:hover {
 main > h2 {
   margin-top: 8px;
 }
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.item {
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: white;
+}
+
+.item h3 {
+  margin: 0 0 6px;
+}
+
+.item p {
+  margin: 0;
+  color: var(--coral);
+  font-weight: 700;
+}
+
+label {
+  display: block;
+  margin: 12px 0 6px;
+  color: var(--charcoal);
+  font-weight: 700;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #aa9b89;
+  border-radius: 3px;
+  background: white;
+  color: var(--ink);
+  font: inherit;
+}
+
+form {
+  max-width: 440px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--cream);
+}
+
+form button {
+  margin-top: 8px;
+}
+
+textarea {
+  display: block;
+  max-width: 600px;
+  resize: vertical;
+}
