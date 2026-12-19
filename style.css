@@ -167,3 +167,83 @@ button:hover {
   max-height: 390px;
   object-fit: contain;
 }
+
+.step-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.quick-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin: 24px 0 56px;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.quick-facts span + span {
+  padding-left: 20px;
+  border-left: 1px solid var(--line);
+}
+
+.section-heading > p:last-child,
+.step-card p {
+  color: var(--muted);
+}
+
+.story {
+  margin-bottom: 52px;
+}
+
+.section-heading {
+  max-width: 660px;
+}
+
+.section-heading h2 {
+  margin-bottom: 8px;
+  font-size: clamp(1.7rem, 3.5vw, 2.3rem);
+}
+
+.section-heading > p:last-child {
+  max-width: 620px;
+  margin: 0;
+}
+
+.steps {
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.steps .section-heading {
+  margin-bottom: 20px;
+}
+
+.step-card {
+  padding-right: 12px;
+}
+
+.step-number {
+  display: block;
+  color: var(--coral);
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.step-card h3 {
+  margin: 4px 0 5px;
+  font-size: 1rem;
+}
+
+.step-card p {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+main > h2 {
+  margin-top: 8px;
+}
