@@ -308,3 +308,74 @@ textarea {
   max-width: 600px;
   resize: vertical;
 }
+
+:focus-visible {
+  outline: 2px solid var(--coral);
+  outline-offset: 2px;
+}
+
+footer {
+  padding: 18px 20px;
+  background: var(--charcoal-dark);
+  color: white;
+  text-align: center;
+}
+
+footer strong {
+  color: #ffb5a8;
+}
+
+@media (max-width: 600px) {
+  header {
+    display: block;
+    padding: 14px 20px;
+  }
+
+  nav {
+    margin-top: 10px;
+    gap: 16px;
+  }
+
+  main {
+    width: min(100% - 28px, 1040px);
+    padding-top: 24px;
+  }
+
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 24px;
+  }
+
+  .hero-photo {
+    min-height: 240px;
+  }
+
+  .hero-photo img {
+    max-height: 320px;
+  }
+
+  .step-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .quick-facts {
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 40px;
+  }
+
+  .quick-facts span + span {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .steps {
+    padding-top: 22px;
+  }
+
+  .step-card {
+    padding-right: 0;
+  }
+}
