@@ -10,3 +10,20 @@ function filterMenu() {
         }
     }
 }
+
+// Check the form and calculate the order total.
+function makeOrder(event) {
+    event.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var food = document.getElementById('food');
+    var quantity = Number(document.getElementById('quantity').value);
+    var message = document.getElementById('message');
+    if (name === '' || quantity < 1 || quantity > 20 || quantity % 1 !== 0) {
+        message.textContent = 'Please enter a valid name and quantity.';
+        document.getElementById('summary').value = '';
+        return;
+    }
+    var total = Number(food.value) * quantity;
+    document.getElementById('summary').value = 'Name: ' + name + '\nItem: ' + food.options[food.selectedIndex].text + '\nQuantity: ' + quantity + '\nTotal: GH₵ ' + total;
+    message.textContent = 'Your order summary is ready.';
+}
